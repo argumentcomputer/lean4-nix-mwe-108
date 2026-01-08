@@ -1,0 +1,15 @@
+{"version": "1.1.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "https://github.com/argumentcomputer/lean4-nix-dep-108.git",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "5099fc4d971469180f6f3c20f672f923305a0a5a",
+   "name": "template",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": null,
+   "inherited": false,
+   "configFile": "lakefile.lean"}],
+ "name": "mwe",
+ "lakeDir": ".lake"}
